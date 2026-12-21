@@ -1,6 +1,6 @@
 cask "letitcook" do
-  version "0.2.0"
-  sha256 "c799bb8b443abfc69a156405c06a5b20a53c401796247036db98c5d833304671"
+  version "0.3.0"
+  sha256 "da528755a32f47cf1496565aeabcc858241da5f6de75197a181c21b4a1aee604"
 
   url "https://github.com/ayushbhargava220/letitcook/releases/download/v#{version}/LetItCook.zip"
   name "letitcook"
